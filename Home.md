@@ -18,7 +18,7 @@ Ini sedikit konfigurasi untuk buat file samba4 di Armbian 5.8.8 userbbuild Ubunt
    browsable = yes
    writable = yes
    read only = no` di barisan share definition biasanya ada konfigurasi [printers] dibawahnya
-3. Untuk anonimus lakukan konfig guest OK, valid users = nobody, untuk user yang telah kita buat sebelumnya : 
+3. Untuk anonimus lakukan konfig guest OK = yes , valid users = nobody, untuk user yang telah kita buat sebelumnya : 
 `[Samba]
    path = /mnt/samples/samba
    valid users = root:Andi
@@ -31,4 +31,4 @@ Ini sedikit konfigurasi untuk buat file samba4 di Armbian 5.8.8 userbbuild Ubunt
 # Noted
 Jikalau pengen melihat direktori partisian dan UUID terdeteksi di mana cukup ketik `df -h` di CLI Ubuntu, dengan nama partisian yang anda sudah buat, kalau belum buatlah partisiannya, liat storage eksternal kalian terbaca tidak di `lsblk` nanti keluar 
 ![](https://github.com/rafi-sudo/samba4/blob/65a43d17cd23ce27eefebc6ed56cf43b7b011d1d/Screenshot_2024-11-07_07-49-44.png)
-jika sudah di partisi akan ada direktori turunanya seperti di atas, dan kalau sduah di moun point ada nama direktori path nya di keterangan mount point.
+jika sudah di partisi akan ada direktori turunannya seperti di atas, dan kalau sudah di mun point ada nama direktori path nya di keterangan mount point.
