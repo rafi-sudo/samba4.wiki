@@ -27,3 +27,8 @@ Ini sedikit konfigurasi untuk buat file samba4 di Armbian 5.8.8 userbbuild Ubunt
    writable = yes
    read only = no`
 4. Setelah itu aktifkan samba saat booting otomatis `systemctl enable smbd` kalau belum bisa di enable pastikan depedencys terinstal lengkap dengan `-y` tadi atau install manual atau tidak kita buat folder konfigurasi `sudo nano /etc/systemd/system/smbd.services` nantinya untuk tempat file systemd samba untuk berjalan otomatis tanpa `systemctl start smbd` , setelah itu restart samba `systemctl restart smbd` atau restart Ubuntunya.
+
+# Noted
+Jikalau pengen melihat direktori partisian dan UUID terdeteksi di mana cukup ketik `df -h` di CLI Ubuntu, dengan nama partisian yang anda sudah buat, kalau belum buatlah partisiannya, liat storage eksternal kalian terbaca tidak di `lsblk` nanti keluar 
+![](https://github.com/rafi-sudo/samba4/blob/65a43d17cd23ce27eefebc6ed56cf43b7b011d1d/Screenshot_2024-11-07_07-49-44.png)
+jika sudah di partisi akan ada direktori turunanya seperti di atas, dan kalau sduah di moun point ada nama direktori path nya di keterangan mount point.
